@@ -46,7 +46,7 @@ Full-stack engineering internship where you'll learn basics of programming to be
 * **Duration**: 6 months, full-time.
 * **Renumeration**: Unpaid for 3 months (training). Paid during hands-on work (you'll be working on real client projects).
 
-## 2. University Programming Internship / Graduate Developer 🎓
+## 2. University Internship / Graduate Developer 🎓
 
 Learn how to build large scale production applications from the scoping stage to production deployment. You will be quickly catching up on the stack we use for our software development. Most of your time will be focused on skilling up from there and building your experience in the application development lifecycle. 
 
