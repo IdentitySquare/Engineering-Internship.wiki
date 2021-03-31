@@ -46,7 +46,7 @@ Full-stack engineering internship where you'll learn basics of programming to be
 * **Duration**: 6 months, full-time.
 * **Renumeration**: Unpaid for 3-4 months (training). Paid during hands-on work (you'll be working on real client projects).
 
-## 2. University Internship / Graduate Developer 🎓
+## 2. University Internship 🎓
 
 Learn how to build large scale production applications from the scoping stage to production deployment. You will be quickly catching up on the stack we use for our software development. Most of your time will be focused on skilling up from there and building your experience in the application development lifecycle. 
 
@@ -56,9 +56,9 @@ Learn how to build large scale production applications from the scoping stage to
 
 ## 3. Startup Developer Immersion 🏎
 
-You already know how to build web platforms and you're looking to level up as a full-stack developer. You will get to grow and be part of our fast-paced development environment while taking ownership of large features. 
+You already know how to build web platforms and you're looking to level up as a full-stack developer. You will get to grow and be part of our fast-paced development environment while taking ownership of large features.
 
-* **Requirements**: 2+ years experience in web application development and demonstrable work examples.
+* **Requirements**: Background in computer science degree or relevant or equivalent work experience + demonstrable work examples.
 * **Duration**: Minimum 3 months.
 * **Renumeration**: Paid.
 
