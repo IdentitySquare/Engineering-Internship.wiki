@@ -44,7 +44,7 @@ Full-stack engineering internship where you'll learn basics of programming to be
 
 * **Requirements**: A working computer.
 * **Duration**: 6 months, full-time.
-* **Renumeration**: Unpaid for 3 months (training). Paid during hands-on work (you'll be working on real client projects).
+* **Renumeration**: Unpaid for 3-4 months (training). Paid during hands-on work (you'll be working on real client projects).
 
 ## 2. University Internship / Graduate Developer 🎓
 
