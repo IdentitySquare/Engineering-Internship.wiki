@@ -1,4 +1,4 @@
-Welcome to Identity Square's internship homepage. You can find the list of available internships below. 
+Welcome to Identity Square's internships. You can find the list of available internships below. 
 
 # ⁉️ Why join Identity Square?
 1. Build the next transformational company working with our clients from a wide array of industries. We work with clients in health, education, technology, SaaS, fitness, sustainability, environment, transportation and social entrepreneurship.  
