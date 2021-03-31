@@ -59,7 +59,7 @@ Learn how to build large scale production applications from the scoping stage to
 You already know how to build web platforms and you're looking to level up as a full-stack developer. You will get to grow and be part of our fast-paced development environment while taking ownership of large features. 
 
 * **Requirements**: 2+ years experience in web application development and demonstrable work examples.
-* **Duration**: Minimum 3 months
+* **Duration**: Minimum 3 months.
 * **Renumeration**: Paid.
 
 # 📨 Apply
