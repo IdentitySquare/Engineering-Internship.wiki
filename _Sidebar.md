@@ -1,1 +1,1 @@
-**[🌐 Identity Square Homepage](https://identitysquare.ie)**
+[🏠 Identity Square &rarr;](https://identitysquare.ie)
